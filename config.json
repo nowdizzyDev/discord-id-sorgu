@@ -1,0 +1,15 @@
+{
+  "token": "BOT_TOKEN",
+  "clientId": "APPLICATION_ID",
+  "guildId": "SUNUCU_ID",
+  "serverName": "SUNUCU_ADI",
+  "bannerUrl": "BANNER_URL",
+  "logChannelId": "LOG_KANAL_ID",
+  "ownerId": "SAHIP_ID",
+  "status": {
+    "type": "PLAYING|STREAMING|LISTENING|WATCHING|COMPETING",
+    "text": "DURUM_YAZISI",
+    "status": "online|idle|dnd|invisible",
+    "url": "TWITCH_URL_STREAMING_ICIN"
+  }
+}
